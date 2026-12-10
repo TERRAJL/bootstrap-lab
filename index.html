@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus TechFest</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER AND RESPONSIVE NAVBAR -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">Campus TechFest</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavbar" aria-controls="siteNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="siteNavbar">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION WITH TWO CALLS TO ACTION -->
+    <section id="home" class="container py-5">
+      <div class="p-5 bg-body-tertiary rounded-3">
+        <h1 class="display-4 fw-bold">Discover the Future at Campus TechFest</h1>
+        <p class="lead">A campus event for students who want to explore web development, cybersecurity, artificial intelligence, and new ideas.</p>
+        <a class="btn btn-primary btn-lg me-2 mb-2" href="#features">Explore Features</a>
+        <button class="btn btn-outline-primary btn-lg mb-2" type="button" data-bs-toggle="modal" data-bs-target="#registrationModal">Register Now</button>
+      </div>
+    </section>
+
+    <!-- SPEAKERS / FEATURES: 1 CARD ON PHONES, 2 ON TABLETS, 3 ON LARGE SCREENS -->
+    <section id="features" class="container py-4">
+      <h2 class="mb-3">Featured Sessions</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+        <div class="col">
+          <article class="card h-100">
+            <div class="ratio ratio-16x9 bg-secondary"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Web Development</h3>
+              <p class="card-text">Learn the foundations of building responsive websites with HTML, CSS, and Bootstrap.</p>
+              <span class="badge text-bg-primary">Web</span>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100">
+            <div class="ratio ratio-16x9 bg-secondary"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Cybersecurity</h3>
+              <p class="card-text">Understand common digital risks and practical ways to protect information.</p>
+              <span class="badge text-bg-success">Security</span>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100">
+            <div class="ratio ratio-16x9 bg-secondary"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Artificial Intelligence</h3>
+              <p class="card-text">Explore how AI tools can support learning, problem-solving, and innovation.</p>
+              <span class="badge text-bg-warning">Innovation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESPONSIVE SCHEDULE TABLE -->
+    <section id="schedule" class="container py-4">
+      <h2 class="mb-3">Event Schedule</h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle">
+          <thead class="table-dark">
+            <tr><th scope="col">Time</th><th scope="col">Session</th><th scope="col">Venue</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>8:00 AM</td><td>Registration and Opening</td><td>College Lobby</td></tr>
+            <tr><td>9:00 AM</td><td>Web Development Workshop</td><td>Computer Laboratory 1</td></tr>
+            <tr><td>10:30 AM</td><td>Cybersecurity Talk</td><td>Audio-Visual Room</td></tr>
+            <tr><td>1:00 PM</td><td>Introduction to Artificial Intelligence</td><td>Computer Laboratory 2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq" class="container py-4">
+      <h2 class="mb-3">Frequently Asked Questions</h2>
+      <div class="accordion" id="landingFaq">
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="landingFaqHeadingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#landingFaqOne" aria-expanded="true" aria-controls="landingFaqOne">Who can attend?</button>
+          </h3>
+          <div id="landingFaqOne" class="accordion-collapse collapse show" aria-labelledby="landingFaqHeadingOne" data-bs-parent="#landingFaq">
+            <div class="accordion-body">All students who are interested in technology and innovation can attend.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="landingFaqHeadingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#landingFaqTwo" aria-expanded="false" aria-controls="landingFaqTwo">Do I need to bring anything?</button>
+          </h3>
+          <div id="landingFaqTwo" class="accordion-collapse collapse" aria-labelledby="landingFaqHeadingTwo" data-bs-parent="#landingFaq">
+            <div class="accordion-body">Bring your school ID, a notebook, and a device when available.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="landingFaqHeadingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#landingFaqThree" aria-expanded="false" aria-controls="landingFaqThree">How do I register?</button>
+          </h3>
+          <div id="landingFaqThree" class="accordion-collapse collapse" aria-labelledby="landingFaqHeadingThree" data-bs-parent="#landingFaq">
+            <div class="accordion-body">Click the Register Now button and complete the registration form.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRATION MODAL: 5+ FIELDS, SELECT, CHECKBOX, VALIDATION -->
+    <section id="contact" class="container py-4">
+      <h2>Join Campus TechFest</h2>
+      <p>Ready to participate? Open the registration form.</p>
+      <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#registrationModal">Open Registration Form</button>
+    </section>
+
+    <div class="modal fade" id="registrationModal" tabindex="-1" aria-labelledby="registrationModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="registrationModalLabel">TechFest Registration</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form id="landingRegistrationForm" class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="regName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="regName" required>
+                <div class="invalid-feedback">Please enter your full name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="regEmail" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="regEmail" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="regPhone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="regPhone" required>
+                <div class="invalid-feedback">Please enter your phone number.</div>
+              </div>
+              <div class="mb-3">
+                <label for="regCourse" class="form-label">Course</label>
+                <select class="form-select" id="regCourse" required>
+                  <option value="" selected disabled>Choose your course</option>
+                  <option>BS Information Technology</option>
+                  <option>BS Computer Science</option>
+                  <option>BS Information Systems</option>
+                  <option>BS Computer Engineering</option>
+                </select>
+                <div class="invalid-feedback">Please select your course.</div>
+              </div>
+              <div class="mb-3">
+                <label for="regYear" class="form-label">Year Level</label>
+                <select class="form-select" id="regYear" required>
+                  <option value="" selected disabled>Choose your year level</option>
+                  <option>1st Year</option>
+                  <option>2nd Year</option>
+                  <option>3rd Year</option>
+                  <option>4th Year</option>
+                </select>
+                <div class="invalid-feedback">Please select your year level.</div>
+              </div>
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="regAgree" required>
+                <label class="form-check-label" for="regAgree">I agree to the event registration terms.</label>
+                <div class="invalid-feedback">You must agree before submitting.</div>
+              </div>
+              <button class="btn btn-primary" type="submit">Submit Registration</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- TOAST SHOWN WHEN VALID REGISTRATION IS SUBMITTED -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="successToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-header">
+        <strong class="me-auto">Campus TechFest</strong>
+        <small>Just now</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body">Your registration was submitted successfully!</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-4 mt-4 border-top">
+    <p class="mb-0">&copy; 2026 Campus TechFest. Built with Bootstrap 5.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const registrationForm = document.getElementById('landingRegistrationForm');
+
+    registrationForm.addEventListener('submit', event => {
+      event.preventDefault();
+      event.stopPropagation();
+      registrationForm.classList.add('was-validated');
+
+      if (!registrationForm.checkValidity()) {
+        return;
+      }
+
+      const toast = bootstrap.Toast.getOrCreateInstance(document.getElementById('successToast'));
+      toast.show();
+    });
+  </script>
+</body>
+</html>
