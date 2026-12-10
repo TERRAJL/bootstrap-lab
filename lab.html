@@ -1,328 +1,370 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bootstrap Lab</title>
+  <title>Bootstrap Lab - Parts 0 to 5</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
 
-<!-- PART 3: NAVBAR -->
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="#">TechFest</a>
-
-    <button class="navbar-toggler" type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#mainNav"
-      aria-controls="mainNav"
-      aria-expanded="false"
-      aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav ms-auto">
-
-        <li class="nav-item">
-          <a class="nav-link active" href="#">Home</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">About</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">Events</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">Contact</a>
-        </li>
-
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#"
-            role="button" data-bs-toggle="dropdown">
-            More
-          </a>
-
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Schedule</a></li>
-            <li><a class="dropdown-item" href="#">Registration</a></li>
-          </ul>
-        </li>
-
-      </ul>
-    </div>
-  </div>
-</nav>
-
-  <div class="container-fluid py-4">
-    
-<h2 class="mb-3">Part 1: Bootstrap Grid System</h2>
-
-<!-- Task 1.2 and 1.3: Three responsive columns -->
-<h4>Three Responsive Columns</h4>
-<div class="row g-3 mb-4">
-  <div class="col-12 col-md-6 col-lg-4">
-    <div class="bg-light border p-3">Column 1</div>
-  </div>
-  <div class="col-12 col-md-6 col-lg-4">
-    <div class="bg-light border p-3">Column 2</div>
-  </div>
-  <div class="col-12 col-md-6 col-lg-4">
-    <div class="bg-light border p-3">Column 3</div>
-  </div>
-</div>
-
-<!-- Task 1.4: Gutters -->
-<h4>Gutter Examples</h4>
-<div class="row gx-5 gy-1 mb-4">
-  <div class="col-6">
-    <div class="bg-primary text-white p-3">Box 1</div>
-  </div>
-  <div class="col-6">
-    <div class="bg-success text-white p-3">Box 2</div>
-  </div>
-</div>
-
-<!-- Task 1.5: Row Columns -->
-<h4>Four Responsive Boxes</h4>
-<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 mb-4">
-  <div class="col">
-    <div class="bg-warning p-3 border">Box 1</div>
-  </div>
-  <div class="col">
-    <div class="bg-warning p-3 border">Box 2</div>
-  </div>
-  <div class="col">
-    <div class="bg-warning p-3 border">Box 3</div>
-  </div>
-  <div class="col">
-    <div class="bg-warning p-3 border">Box 4</div>
-  </div>
-</div>
-
-<!-- Task 1.6: Centered Column -->
-<h4>Centered Column</h4>
-<div class="row mb-4">
-  <div class="col-md-6 offset-md-3">
-    <div class="bg-info p-3 border text-center">
-      Centered Column
-    </div>
-  </div>
-</div>
-
-<!-- Task 1.6: Column Ordering -->
-<h4>Column Ordering</h4>
-<div class="row g-3">
-  <div class="col-4 order-2 order-md-1">
-    <div class="bg-primary text-white p-3">Column 1</div>
-  </div>
-  <div class="col-4 order-3 order-md-2">
-    <div class="bg-success text-white p-3">Column 2</div>
-  </div>
-  <div class="col-4 order-1 order-md-3">
-    <div class="bg-danger text-white p-3">Column 3</div>
-  </div>
-</div>
-</div>
-
-  </div>
-
-<!-- PART 2: TYPOGRAPHY, COLOR, SPACING AND FLEX -->
-
-<div class="container-fluid py-4">
-
-  <h2 class="display-4">Part 2: Bootstrap Utilities</h2>
-
-  <p class="lead">
-    Welcome to our Bootstrap typography and utility class activity!
-  </p>
-
-  <p class="text-body-secondary">
-    This is a small secondary text using Bootstrap.
-  </p>
-
-  <!-- Task 2.2: Text Utilities -->
-  <h3 class="fw-bold fst-italic text-uppercase text-decoration-underline text-center text-md-start">
-    Text Utilities Example
-  </h3>
-
-  <!-- Task 2.3: Colored Boxes -->
-  <h4 class="mt-4">Colored Boxes</h4>
-
-  <div class="row g-3">
-    <div class="col-md-6">
-      <div class="text-bg-primary p-4">Primary Box</div>
-    </div>
-
-    <div class="col-md-6">
-      <div class="text-bg-success p-4">Success Box</div>
-    </div>
-
-    <div class="col-md-6">
-      <div class="bg-warning-subtle p-4">Warning Box</div>
-    </div>
-
-    <div class="col-md-6">
-      <div class="border border-2 rounded-3 shadow-sm p-4">
-        Border Box
-      </div>
-    </div>
-  </div>
-
-  <!-- Task 2.4: Centered Box -->
-  <h4 class="mt-4">Centered Box</h4>
-
-  <div class="w-50 mx-auto p-4 mb-5 bg-info text-center">
-    This box is centered.
-  </div>
-
-  <!-- Task 2.5: Flexbox Toolbar -->
-  <h4>Flexbox Toolbar</h4>
-
-  <div class="d-flex justify-content-between align-items-center gap-3 p-3 border rounded">
-    <strong>My Logo</strong>
-
-    <div>
-      <button class="btn btn-outline-secondary btn-sm">Login</button>
-      <button class="btn btn-primary btn-sm">Sign up</button>
-    </div>
-  </div>
-
-  <!-- Task 2.6: Display Utilities -->
-  <h4 class="mt-4">Display Utilities</h4>
-
-  <div class="d-none d-md-block bg-success text-white p-3 mb-2">
-    Visible on tablets and desktops.
-  </div>
-
-  <div class="d-block d-md-none bg-warning p-3">
-    Visible on phones only.
-  </div>
-
-</div>
-
-<!-- PART 3: HERO SECTION -->
-<div class="container py-4">
-
-  <div class="p-5 mb-4 bg-body-tertiary rounded-3">
-    <h1 class="display-5 fw-bold">
-      Welcome to Campus TechFest!
-    </h1>
-
-    <p class="lead">
-      Explore technology, innovation, and creativity
-      with fellow students.
-    </p>
-
-    <button class="btn btn-primary btn-lg">
-      Learn More
-    </button>
-  </div>
-
-</div>
-
-<!-- TASK 3.3: BUTTONS -->
-<div class="container py-3">
-
-  <h3>Bootstrap Button Examples</h3>
-
-  <button class="btn btn-primary">Primary</button>
-  <button class="btn btn-outline-secondary">Secondary</button>
-  <button class="btn btn-success btn-sm">Success</button>
-  <button class="btn btn-danger btn-lg">Danger</button>
-
-  <div class="row mt-3">
-    <div class="col-md-4">
-      <button class="btn btn-primary w-100">
-        Full Width Button
+  <!-- PART 3: NAVBAR (TASK 3.1) -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#top">TechFest</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
       </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#top">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#part1">Grid</a></li>
+          <li class="nav-item"><a class="nav-link" href="#part3">Components</a></li>
+          <li class="nav-item"><a class="nav-link" href="#part4">Registration</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#faq">FAQ</a></li>
+              <li><a class="dropdown-item" href="#attendees">Attendees</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
     </div>
-  </div>
+  </nav>
 
-</div>
+  <main id="top">
+    <!-- PART 0: SETUP AND FIRST PAGE (TASK 0.2) -->
+    <section class="container py-4">
+      <h1>Hello, Bootstrap!</h1>
+      <p class="text-body-secondary">This page uses Bootstrap 5.3.9 from the official CDN.</p>
+      <button class="btn btn-primary" type="button">It works</button>
+    </section>
 
-<!-- TASK 3.4: CARDS -->
-<div class="container py-4">
+    <!-- PART 1: CONTAINERS AND GRID SYSTEM -->
+    <section class="container py-3">
+      <h2>Part 1: Containers and the Grid System</h2>
+      <p><strong>.container</strong> uses responsive maximum widths. The next section uses <strong>.container-fluid</strong> to take up the full available width.</p>
+    </section>
 
-  <h3 class="mb-3">Featured Events</h3>
+    <section id="part1" class="container-fluid py-3">
+      <!-- TASKS 1.2 AND 1.3 -->
+      <h3>Three Responsive Columns</h3>
+      <div class="row g-3 mb-4">
+        <div class="col-12 col-md-6 col-lg-4"><div class="bg-light border p-3">Column 1</div></div>
+        <div class="col-12 col-md-6 col-lg-4"><div class="bg-light border p-3">Column 2</div></div>
+        <div class="col-12 col-md-6 col-lg-4"><div class="bg-light border p-3">Column 3</div></div>
+      </div>
 
-  <div class="row row-cols-1 row-cols-md-3 g-4">
+      <!-- TASK 1.4 -->
+      <h3>Gutter Examples</h3>
+      <div class="row gx-5 gy-1 mb-4">
+        <div class="col-md-6"><div class="bg-primary text-white p-3">Box 1</div></div>
+        <div class="col-md-6"><div class="bg-success text-white p-3">Box 2</div></div>
+      </div>
 
-    <div class="col">
-      <div class="card h-100">
-        <div class="ratio ratio-16x9 bg-secondary"></div>
-        <div class="card-body">
-          <h5 class="card-title">
-            Web Development
-            <span class="badge text-bg-success">New</span>
-          </h5>
-          <p class="card-text">
-            Learn to create modern websites using HTML,
-            CSS, and Bootstrap.
-          </p>
-          <button class="btn btn-primary">Learn More</button>
+      <!-- TASK 1.5 -->
+      <h3>Four Responsive Boxes</h3>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 mb-4">
+        <div class="col"><div class="bg-warning p-3 border">Box 1</div></div>
+        <div class="col"><div class="bg-warning p-3 border">Box 2</div></div>
+        <div class="col"><div class="bg-warning p-3 border">Box 3</div></div>
+        <div class="col"><div class="bg-warning p-3 border">Box 4</div></div>
+      </div>
+
+      <!-- TASK 1.6: OFFSET -->
+      <h3>Centered Column</h3>
+      <div class="row mb-4">
+        <div class="col-md-6 offset-md-3"><div class="bg-info p-3 border text-center">Centered Column</div></div>
+      </div>
+
+      <!-- TASK 1.6: ORDER UTILITIES -->
+      <h3>Column Ordering</h3>
+      <div class="row g-3">
+        <div class="col-4 order-2 order-md-1"><div class="bg-primary text-white p-3">Column 1</div></div>
+        <div class="col-4 order-3 order-md-2"><div class="bg-success text-white p-3">Column 2</div></div>
+        <div class="col-4 order-1 order-md-3"><div class="bg-danger text-white p-3">Column 3</div></div>
+      </div>
+    </section>
+
+    <!-- PART 2: TYPOGRAPHY, COLOR, SPACING, AND FLEX UTILITIES -->
+    <section class="container-fluid py-4">
+      <h2 class="display-4">Part 2: Bootstrap Utilities</h2>
+      <p class="lead">Welcome to our Bootstrap typography and utility class activity!</p>
+      <p class="text-body-secondary">This is a small secondary text using Bootstrap.</p>
+
+      <!-- TASK 2.2 -->
+      <h3 class="text-center text-md-start fw-bold fst-italic text-uppercase text-decoration-underline">Text Utilities Example</h3>
+
+      <!-- TASK 2.3 -->
+      <h4 class="mt-4">Colored Boxes</h4>
+      <div class="row g-3">
+        <div class="col-md-6"><div class="text-bg-primary p-4">Primary Box</div></div>
+        <div class="col-md-6"><div class="text-bg-success p-4">Success Box</div></div>
+        <div class="col-md-6"><div class="bg-warning-subtle p-4">Warning Box</div></div>
+        <div class="col-md-6"><div class="border border-2 rounded-3 shadow-sm p-4">Border Box</div></div>
+      </div>
+
+      <!-- TASK 2.4 -->
+      <h4 class="mt-4">Centered Box</h4>
+      <div class="w-50 mx-auto p-4 mb-5 bg-info text-center">This box is centered.</div>
+
+      <!-- TASK 2.5 -->
+      <h4>Flexbox Toolbar</h4>
+      <div class="d-flex justify-content-between align-items-center gap-3 p-3 border rounded">
+        <strong>My Logo</strong>
+        <div>
+          <button class="btn btn-outline-secondary btn-sm" type="button">Login</button>
+          <button class="btn btn-primary btn-sm" type="button">Sign up</button>
+        </div>
+      </div>
+
+      <!-- TASK 2.6 -->
+      <h4 class="mt-4">Display Utilities</h4>
+      <div class="d-none d-md-block bg-success text-white p-3 mb-2">Visible on tablets and desktops.</div>
+      <div class="d-block d-md-none bg-warning p-3">Visible on phones only.</div>
+    </section>
+
+    <!-- PART 3: COMPONENTS -->
+    <section id="part3" class="container py-4">
+      <!-- TASK 3.2: HERO -->
+      <div class="p-5 mb-4 bg-body-tertiary rounded-3">
+        <h2 class="display-5 fw-bold">Welcome to Campus TechFest!</h2>
+        <p class="lead">Explore technology, innovation, and creativity with fellow students.</p>
+        <a class="btn btn-primary btn-lg" href="#part4">Register Now</a>
+      </div>
+
+      <!-- TASK 3.3: BUTTON VARIANTS -->
+      <h3>Bootstrap Button Examples</h3>
+      <div class="d-flex flex-wrap gap-2 mb-3">
+        <button class="btn btn-primary" type="button">Primary</button>
+        <button class="btn btn-outline-secondary" type="button">Secondary</button>
+        <button class="btn btn-success btn-sm" type="button">Success</button>
+        <button class="btn btn-danger btn-lg" type="button">Danger</button>
+      </div>
+      <div class="row mb-4">
+        <div class="col-md-4"><button class="btn btn-primary w-100" type="button">Full Width Button</button></div>
+      </div>
+
+      <!-- TASK 3.4: CARDS -->
+      <h3 class="mb-3">Featured Events</h3>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <div class="ratio ratio-16x9 bg-secondary"></div>
+            <div class="card-body">
+              <h5 class="card-title">Web Development <span class="badge text-bg-success">New</span></h5>
+              <p class="card-text">Learn how to create modern websites using HTML, CSS, and Bootstrap.</p>
+              <a href="#part4" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <div class="ratio ratio-16x9 bg-secondary"></div>
+            <div class="card-body">
+              <h5 class="card-title">Cybersecurity</h5>
+              <p class="card-text">Discover ways to protect computers, networks, and information.</p>
+              <a href="#part4" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <div class="ratio ratio-16x9 bg-secondary"></div>
+            <div class="card-body">
+              <h5 class="card-title">Artificial Intelligence</h5>
+              <p class="card-text">Explore AI and its applications in modern technology.</p>
+              <a href="#part4" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TASK 3.5: DISMISSIBLE ALERT -->
+      <div class="alert alert-success alert-dismissible fade show mt-4" role="alert">
+        <strong>Success!</strong> Welcome to the Campus TechFest website!
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    </section>
+
+    <!-- PART 4: FORMS AND TABLES; PART 5 MOVES FORM INTO MODAL -->
+    <section id="part4" class="container py-4">
+      <h2>Part 4: Student Registration</h2>
+      <p class="text-body-secondary">Open the registration form below. This form is placed inside a Bootstrap modal as required in Part 5.</p>
+      <!-- TASK 5.1: MODAL TRIGGER -->
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registrationModal">Register Now</button>
+
+      <!-- TASK 4.4: ATTENDEES TABLE -->
+      <div id="attendees" class="mt-5">
+        <h3 class="mb-3">Registered Attendees</h3>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover align-middle">
+            <thead class="table-dark">
+              <tr><th scope="col">Name</th><th scope="col">Course</th><th scope="col">Year</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Juan Dela Cruz</td><td>BS Information Technology</td><td>1st Year</td></tr>
+              <tr><td>Maria Santos</td><td>BS Computer Science</td><td>2nd Year</td></tr>
+              <tr><td>Pedro Reyes</td><td>BS Information Systems</td><td>3rd Year</td></tr>
+              <tr><td>Ana Garcia</td><td>BS Computer Engineering</td><td>4th Year</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 5.1: MODAL WITH THE PART 4 REGISTRATION FORM -->
+    <div class="modal fade" id="registrationModal" tabindex="-1" aria-labelledby="registrationModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="registrationModalLabel">Campus TechFest Registration</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <!-- TASKS 4.1, 4.2, 4.3, AND 4.5: REGISTRATION FORM -->
+            <form class="needs-validation" id="registrationForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control" id="fullName" placeholder="Full Name" required>
+                    <label for="fullName">Full Name</label>
+                    <div class="invalid-feedback">Please enter your full name.</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <div class="input-group has-validation">
+                    <span class="input-group-text">@</span>
+                    <input type="email" class="form-control" id="email" placeholder="Enter email" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mb-3 mt-3">
+                <label for="course" class="form-label">Course</label>
+                <select class="form-select" id="course" required>
+                  <option value="" selected disabled>Choose your course</option>
+                  <option value="BSIT">BS Information Technology</option>
+                  <option value="BSCS">BS Computer Science</option>
+                  <option value="BSIS">BS Information Systems</option>
+                  <option value="BSCpE">BS Computer Engineering</option>
+                </select>
+                <div class="invalid-feedback">Please select your course.</div>
+              </div>
+
+              <fieldset class="mb-3">
+                <legend class="fs-6">Year Level</legend>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="yearLevel" id="firstYear" value="1st Year" required>
+                  <label class="form-check-label" for="firstYear">1st Year</label>
+                  <div class="invalid-feedback">Please select your year level.</div>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="yearLevel" id="secondYear" value="2nd Year">
+                  <label class="form-check-label" for="secondYear">2nd Year</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="yearLevel" id="thirdYear" value="3rd Year">
+                  <label class="form-check-label" for="thirdYear">3rd Year</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="yearLevel" id="fourthYear" value="4th Year">
+                  <label class="form-check-label" for="fourthYear">4th Year</label>
+                </div>
+              </fieldset>
+
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="agree" required>
+                <label class="form-check-label" for="agree">I agree to the registration terms.</label>
+                <div class="invalid-feedback">You must agree before submitting.</div>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Register</button>
+              <button class="btn btn-secondary" type="reset">Reset</button>
+            </form>
+          </div>
         </div>
       </div>
     </div>
 
-    <div class="col">
-      <div class="card h-100">
-        <div class="ratio ratio-16x9 bg-secondary"></div>
-        <div class="card-body">
-          <h5 class="card-title">Cybersecurity</h5>
-          <p class="card-text">
-            Discover ways to protect computers,
-            networks, and information.
-          </p>
-          <button class="btn btn-primary">Learn More</button>
+    <!-- PART 5.2: ACCORDION -->
+    <section id="faq" class="container py-4">
+      <h2>Frequently Asked Questions</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeadingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">Who can join?</button>
+          </h3>
+          <div id="faqOne" class="accordion-collapse collapse show" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">All interested students are welcome to join Campus TechFest.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeadingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">Is it free?</button>
+          </h3>
+          <div id="faqTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Yes. There is no registration fee for this sample campus event.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeadingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">Where is it held?</button>
+          </h3>
+          <div id="faqThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">It will be held on the college campus. Check the event schedule for room details.</div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="col">
-      <div class="card h-100">
-        <div class="ratio ratio-16x9 bg-secondary"></div>
-        <div class="card-body">
-          <h5 class="card-title">Artificial Intelligence</h5>
-          <p class="card-text">
-            Explore AI and its applications
-            in modern technology.
-          </p>
-          <button class="btn btn-primary">Learn More</button>
-        </div>
+    <!-- PART 5.3: TOOLTIP -->
+    <section class="container py-3">
+      <h2>Tooltip Example</h2>
+      <button type="button" class="btn btn-outline-primary" data-bs-toggle="tooltip" data-bs-title="Hello!">Hover over me</button>
+    </section>
+  </main>
+
+  <!-- PART 5.4: TOAST -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="liveToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-header">
+        <strong class="me-auto">Campus TechFest</strong>
+        <small>Just now</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
       </div>
+      <div class="toast-body">Registration completed successfully!</div>
     </div>
-
-  </div>
-</div>
-
-<!-- TASK 3.5: DISMISSIBLE ALERT -->
-<div class="container py-3">
-
-  <div class="alert alert-success alert-dismissible fade show"
-       role="alert">
-
-    <strong>Success!</strong>
-    Welcome to the Campus TechFest website!
-
-    <button type="button"
-      class="btn-close"
-      data-bs-dismiss="alert"
-      aria-label="Close">
-    </button>
-
   </div>
 
-</div>
-
-
-
+  <!-- BOOTSTRAP JAVASCRIPT BUNDLE INCLUDES POPPER -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-  
+
+  <!-- PART 4 VALIDATION + PART 5 TOOLTIP AND TOAST JAVASCRIPT -->
+  <script>
+    // Activate all tooltips on the page.
+    const tooltipEls = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    [...tooltipEls].forEach(el => new bootstrap.Tooltip(el));
+
+    // Validate the registration form and show a toast when it is valid.
+    document.querySelectorAll('.needs-validation').forEach(form => {
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        event.stopPropagation();
+        form.classList.add('was-validated');
+
+        if (!form.checkValidity()) {
+          return;
+        }
+
+        const toastEl = document.getElementById('liveToast');
+        const toast = bootstrap.Toast.getOrCreateInstance(toastEl);
+        toast.show();
+      });
+    });
+  </script>
 </body>
 </html>
